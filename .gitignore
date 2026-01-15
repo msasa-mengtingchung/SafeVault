@@ -1,0 +1,44 @@
+# ----------------------------
+# IDE / Editor / OS files
+# ----------------------------
+
+# Visual Studio / Rider / JetBrains
+**/.vs/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+**/.idea/
+**/*.sln.iml
+
+# OS generated files
+**/.DS_Store
+**/Thumbs.db
+
+# ----------------------------
+# Build / Output
+# ----------------------------
+**/bin/
+**/obj/
+**/out/
+
+# ----------------------------
+# NuGet / Packages
+# ----------------------------
+**/*.nupkg
+**/*.snupkg
+**/packages/
+**/.nuget/
+
+# ----------------------------
+# ASP.NET Core / Config / Logs
+# ----------------------------
+**/appsettings.json    
+**/*.db                
+**/*.log               
+
+# ----------------------------
+# Node / Frontend
+# ----------------------------
+**/node_modules/
+**/dist/
